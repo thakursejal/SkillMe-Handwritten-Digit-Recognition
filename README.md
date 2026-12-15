@@ -131,3 +131,90 @@ The saved model was successfully loaded and tested. Its predictions matched the 
 Conclusion
 
 SVM achieved the highest cross-validation accuracy among the four evaluated models. It achieved 98.61% accuracy on the 8×8 handwritten digits dataset and 95.7% accuracy on the MNIST dataset, demonstrating effective handwritten digit classification.
+
+🚀 VisionAI – Local Computer Vision & Multi-Modal Intelligence Studio
+
+A Machine Learning project series | SkillMe Internship | Week 3
+
+✨ Week 3: Handwritten Digit Recognition Web App
+
+Introducing VisionAI, an interactive web application that recognizes handwritten digits using a trained Support Vector Machine (SVM) model.
+
+Draw a digit on the sketchpad or upload an image, and VisionAI predicts the most likely digits with confidence scores!
+
+🌐 Live Demo
+
+🚀 "Try VisionAI – Live Application" (https://huggingface.co/spaces/Thakur-sejal18/visionai-digit-recognition)
+
+💡 Key Features
+
+- ✍️ Interactive handwritten digit drawing.
+- 🖼️ Upload handwritten digit images.
+- 🎯 Top 3 predictions with confidence scores.
+- 🔍 Image preprocessing and normalization.
+- 📐 Automatic resizing to 28 × 28 pixels.
+- ⚠️ Friendly handling of empty and invalid inputs.
+- ⚡ Trained SVM model loaded once at application startup.
+
+🛠️ Tech Stack
+
+Technology| Purpose
+Python| Core programming
+Scikit-learn| SVM model
+Gradio| Interactive web interface
+NumPy| Numerical operations
+Pillow| Image processing
+Joblib| Model loading
+Hugging Face Spaces| Application deployment
+
+📊 Handwritten Digit Testing Results
+
+Tested the application using 13 handwritten digit samples.
+
+Actual Digit| Predicted Digit| Confidence
+0| 0| 83%
+1| 1| 37%
+2| 2| 95%
+2| 2| 59%
+3| 3| 100%
+3| 3| 72%
+4| 4| 50%
+5| 5| 31%
+6| 6| 80%
+8| 3| 49%
+8| 8| 97%
+9| 9| 39%
+9| 9| 33%
+
+Observed sample accuracy: 92.31% (12/13 correct predictions).
+
+Note: This is a small handwritten-sample evaluation, not the model's general test accuracy. Confidence scores represent the model's predicted probabilities.
+
+🧠 What I Learned
+
+- Integrating a trained ML model into a web application.
+- Building interactive interfaces using Gradio.
+- Preprocessing real handwritten images.
+- Displaying multiple predictions with confidence scores.
+- Handling application errors.
+- Deploying an ML application using Hugging Face Spaces.
+
+📁 Project Files
+
+- "week1_digits.ipynb" – KNN implementation.
+- "week2_model_comparison.ipynb" – ML model comparison.
+- "week3_gradio_digit_app.ipynb" – Gradio application development.
+- "app.py" – Main application.
+- "requirements.txt" – Project dependencies.
+- "digit_model.joblib" – Trained MNIST model.
+
+🔗 Project Links
+
+- 🌐 Live Demo: https://huggingface.co/spaces/Thakur-sejal18/visionai-digit-recognition
+- 💻 GitHub Repository: https://github.com/thakursejal/SkillMe-Handwritten-Digit-Recognition
+
+---
+
+Status: Week 3 Completed | VisionAI successfully deployed! 🎉
+
+Learning, building, experimenting, and deploying – one week at a time.
